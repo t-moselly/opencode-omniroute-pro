@@ -55,12 +55,14 @@ flowchart TD
 
 ### 🪟 على نظام Windows (PowerShell)
 ```powershell
+git clone https://github.com/t-moselly/opencode-omniroute-pro.git
 cd opencode-omniroute-pro
 powershell -ExecutionPolicy Bypass -File .\scripts\setup.ps1
 ```
 
 ### 🐧🍎 على نظام Linux / macOS (Terminal)
 ```bash
+git clone https://github.com/t-moselly/opencode-omniroute-pro.git
 cd opencode-omniroute-pro
 chmod +x scripts/setup.sh
 ./scripts/setup.sh
