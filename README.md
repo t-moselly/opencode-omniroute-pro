@@ -10,7 +10,7 @@
 [![OmniRoute](https://img.shields.io/badge/Gateway-OmniRoute%20Docker-orange.svg)](https://github.com/diegosouzapw/OmniRoute)
 [![Zero Secrets](https://img.shields.io/badge/Security-Zero%20Hardcoded%20Keys-brightgreen.svg)](#)
 
-**[⬇️ تحميل مباشر ZIP (بدون Git)](https://github.com/t-moselly/opencode-omniroute-pro/archive/refs/heads/main.zip)** · **[📘 الدليل التعليمي خطوة بخطوة (العربية)](./TUTORIAL_AR.md)** · **[📗 Step-by-Step Tutorial (English)](./TUTORIAL_EN.md)**
+**[⬇️ تحميل مباشر ZIP (Download ZIP)](https://github.com/t-moselly/opencode-omniroute-pro/archive/refs/heads/main.zip)** · **[📘 الدليل بالعربية](./TUTORIAL_AR.md)** · **[🇩🇪 Anleitung auf Deutsch](./TUTORIAL_DE.md)** · **[📗 English Tutorial](./TUTORIAL_EN.md)**
 
 </div>
 
@@ -75,6 +75,7 @@ chmod +x scripts/setup.sh
 ## 📖 الشرح التفصيلي خطوة بخطوة | Detailed Tutorials
 
 * **بالعربية (من الصفر حتى الاحتراف):** افتح ملف **[TUTORIAL_AR.md](./TUTORIAL_AR.md)**
+* **Auf Deutsch (Von Null bis zum fertigen System):** Öffne **[TUTORIAL_DE.md](./TUTORIAL_DE.md)**
 * **In English (Complete Walkthrough):** Open **[TUTORIAL_EN.md](./TUTORIAL_EN.md)**
 
 ---
