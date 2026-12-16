@@ -1,0 +1,50 @@
+[
+  {
+    "name": "agent-architect",
+    "strategy": "priority",
+    "models": [
+      "ollamacloud/deepseek-v4-pro:0813",
+      "ollamacloud/kimi-k3.1-pro",
+      "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+      "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "ollamacloud/glm-5.3",
+      "auto/coding:free"
+    ]
+  },
+  {
+    "name": "agent-coder",
+    "strategy": "priority",
+    "models": [
+      "ollamacloud/kimi-k2.7-code",
+      "openrouter/particle-ai/particle-1:free",
+      "ollamacloud/deepseek-v4-pro:0813",
+      "ollamacloud/glm-5.3",
+      "openrouter/recursive/flint-v1.0:free",
+      "auto/coding:free"
+    ]
+  },
+  {
+    "name": "agent-reviewer",
+    "strategy": "priority",
+    "models": [
+      "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+      "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "ollamacloud/mistral-large-4",
+      "ollamacloud/kimi-k3.1-pro",
+      "ollamacloud/deepseek-v4-pro:0813",
+      "auto/coding:free"
+    ]
+  },
+  {
+    "name": "agent-fast",
+    "strategy": "priority",
+    "models": [
+      "ollamacloud/deepseek-v4.1-flash",
+      "ollamacloud/glm-5.3-flash",
+      "ollamacloud/minimax-m3.1-flash",
+      "openrouter/baidu/ernie-5.5-flash-preview:free",
+      "openrouter/nvidia/nemotron-3.5-lightning:free",
+      "auto/best-free"
+    ]
+  }
+]

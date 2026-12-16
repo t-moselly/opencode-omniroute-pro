@@ -1,0 +1,100 @@
+{
+  "$schema": "https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/dev/assets/oh-my-opencode.schema.json",
+  "telemetry": false,
+  "model_fallback": true,
+  "sisyphus_agent": {
+    "default_builder_enabled": true
+  },
+  "agents": {
+    "sisyphus": {
+      "model": "omniroute/auto/best-reasoning",
+      "fallback_models": ["omniroute/auto/best-coding", "omniroute/auto/coding:free", "omniroute/auto"]
+    },
+    "hephaestus": {
+      "model": "omniroute/auto/best-coding",
+      "fallback_models": ["omniroute/auto/coding:free", "omniroute/auto/best-reasoning", "omniroute/auto"]
+    },
+    "sisyphus-junior": {
+      "model": "omniroute/auto/coding:free",
+      "fallback_models": ["omniroute/auto/best-coding-fast", "omniroute/auto"]
+    },
+    "OpenCode-Builder": {
+      "model": "omniroute/auto/best-coding",
+      "fallback_models": ["omniroute/auto/coding:free", "omniroute/auto"]
+    },
+    "build": {
+      "model": "omniroute/auto/best-coding",
+      "fallback_models": ["omniroute/auto/coding:free", "omniroute/auto"]
+    },
+    "plan": {
+      "model": "omniroute/auto/best-reasoning",
+      "fallback_models": ["omniroute/auto/best-coding", "omniroute/auto"]
+    },
+    "prometheus": {
+      "model": "omniroute/auto/best-reasoning",
+      "fallback_models": ["omniroute/auto/best-coding", "omniroute/auto"]
+    },
+    "metis": {
+      "model": "omniroute/auto/best-reasoning",
+      "fallback_models": ["omniroute/auto/best-fast", "omniroute/auto"]
+    },
+    "momus": {
+      "model": "omniroute/auto/best-reasoning",
+      "fallback_models": ["omniroute/auto/best-coding", "omniroute/auto"]
+    },
+    "oracle": {
+      "model": "omniroute/auto/best-reasoning",
+      "fallback_models": ["omniroute/auto/best-coding", "omniroute/auto"]
+    },
+    "atlas": {
+      "model": "omniroute/auto/best-reasoning",
+      "fallback_models": ["omniroute/auto/coding:free", "omniroute/auto"]
+    },
+    "librarian": {
+      "model": "omniroute/auto/best-fast",
+      "fallback_models": ["omniroute/auto/best-free", "omniroute/auto"]
+    },
+    "explore": {
+      "model": "omniroute/auto/best-fast",
+      "fallback_models": ["omniroute/auto/best-free", "omniroute/auto"]
+    },
+    "multimodal-looker": {
+      "model": "omniroute/auto/best-vision",
+      "fallback_models": ["omniroute/auto/best-fast", "omniroute/auto"]
+    }
+  },
+  "categories": {
+    "ultrabrain": {
+      "model": "omniroute/auto/best-reasoning",
+      "fallback_models": ["omniroute/auto/best-coding", "omniroute/auto"]
+    },
+    "deep": {
+      "model": "omniroute/auto/best-reasoning",
+      "fallback_models": ["omniroute/auto/coding:free", "omniroute/auto"]
+    },
+    "visual-engineering": {
+      "model": "omniroute/auto/best-coding",
+      "fallback_models": ["omniroute/auto/coding:free", "omniroute/auto"]
+    },
+    "artistry": {
+      "model": "omniroute/auto/best-coding",
+      "fallback_models": ["omniroute/auto/best-chat", "omniroute/auto"]
+    },
+    "unspecified-high": {
+      "model": "omniroute/auto/best-coding",
+      "fallback_models": ["omniroute/auto/coding:free", "omniroute/auto"]
+    },
+    "unspecified-low": {
+      "model": "omniroute/auto/best-fast",
+      "fallback_models": ["omniroute/auto/best-free", "omniroute/auto"]
+    },
+    "quick": {
+      "model": "omniroute/auto/best-fast",
+      "fallback_models": ["omniroute/auto/best-free", "omniroute/auto"]
+    },
+    "writing": {
+      "model": "omniroute/auto/best-chat",
+      "fallback_models": ["omniroute/auto/best-free", "omniroute/auto"]
+    }
+  }
+}

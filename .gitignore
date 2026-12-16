@@ -1,0 +1,35 @@
+# Secrets & Environment Files (NEVER commit real keys or passwords)
+.env
+.env.*
+!.env.example
+docker/.env
+docker/.env.*
+!docker/.env.example
+*.key
+*.pem
+*secret*
+*credentials*
+
+# OmniRoute Local Runtime Data & SQLite Databases
+data/
+docker/data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.db-shm
+*.db-wal
+
+# Backups & Logs
+backups/
+*.backup.*
+*.bak
+*.log
+logs/
+
+# Node / OS / Editor Artifacts
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
