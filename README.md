@@ -10,7 +10,7 @@
 [![OmniRoute](https://img.shields.io/badge/Gateway-OmniRoute%20Docker-orange.svg)](https://github.com/diegosouzapw/OmniRoute)
 [![Zero Secrets](https://img.shields.io/badge/Security-Zero%20Hardcoded%20Keys-brightgreen.svg)](#)
 
-**[📘 الدليل التعليمي الكامل خطوة بخطوة (العربية)](./TUTORIAL_AR.md)** · **[📗 Full Step-by-Step Tutorial (English)](./TUTORIAL_EN.md)**
+**[⬇️ تحميل مباشر ZIP (بدون Git)](https://github.com/t-moselly/opencode-omniroute-pro/archive/refs/heads/main.zip)** · **[📘 الدليل التعليمي خطوة بخطوة (العربية)](./TUTORIAL_AR.md)** · **[📗 Step-by-Step Tutorial (English)](./TUTORIAL_EN.md)**
 
 </div>
 
